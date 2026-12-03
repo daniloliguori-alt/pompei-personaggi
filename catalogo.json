@@ -1,0 +1,29 @@
+{
+  "base": "https://cdn.jsdelivr.net/gh/daniloliguori-alt/pompei-personaggi@main/",
+  "modelli": [
+    {
+      "id": "fauno",
+      "nome": "Statua del Fauno",
+      "glb": "fauno.glb"
+    },
+    {
+      "id": "carro",
+      "nome": "Carro con cavallo",
+      "glb": "carro.glb",
+      "insieme_a": "cavallo.glb"
+    },
+    {
+      "id": "domus_simposio",
+      "nome": "Domus del Simposio",
+      "glb": "domus_simposio.glb",
+      "json": "domus_simposio.json"
+    },
+    {
+      "id": "domus_astronomo",
+      "nome": "Domus dell'Astronomo",
+      "glb": "domus_astronomo.glb",
+      "json": "domus_astronomo.json"
+    }
+  ],
+  "note": "Per aggiungere un oggetto all'editor: carica il .glb su GitHub e aggiungi una riga qui."
+}

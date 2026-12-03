@@ -1,20 +1,75 @@
 {
   "base": "https://cdn.jsdelivr.net/gh/daniloliguori-alt/pompei-personaggi@main/",
   "giocabili": [
-    {"id": "aurelia", "nome": "Aurelia", "genere": "F", "eta": "giovane", "glb": "aurelia_v3.glb", "terme": "aurelia_terme.glb", "predefinito": true,
-     "presentazione": "Fisica e ricercatrice, mandata da Roma dopo il terremoto del 62."},
-    {"id": "quinto", "nome": "Quinto", "genere": "M", "eta": "giovane", "glb": "quinto_v2.glb", "terme": "quinto_terme.glb",
-     "presentazione": "Inviato di Plinio il Vecchio per scoprire le cause delle scosse."},
-    {"id": "livia", "nome": "Livia", "genere": "F", "eta": "giovane", "glb": "bionda.glb", "terme": null,
-     "presentazione": "Figlia di un mercante di tessuti, conosce ogni vicolo della città."},
-    {"id": "elena", "nome": "Elena", "genere": "F", "eta": "giovane", "glb": "tizia.glb", "terme": "tizia_terme.glb",
-     "presentazione": "Greca di Neapolis, interprete e lettrice di iscrizioni."},
-    {"id": "anziano", "nome": "Tiberio", "genere": "M", "eta": "anziano", "glb": "anziano.glb", "terme": null,
-     "presentazione": "Vecchio magistrato di Pompei, ricorda bene il terremoto del 62."}
+    {
+      "id": "aurelia",
+      "nome": "Aurelia",
+      "genere": "F",
+      "eta": "giovane",
+      "glb": "aurelia_v3.glb",
+      "terme": "aurelia_terme.glb",
+      "predefinito": true,
+      "presentazione": "Fisica e ricercatrice, mandata da Roma dopo il terremoto del 62."
+    },
+    {
+      "id": "elena",
+      "nome": "Elena",
+      "genere": "F",
+      "eta": "giovane",
+      "glb": "tizia.glb",
+      "terme": "tizia_terme.glb",
+      "presentazione": "Greca di Neapolis, interprete e lettrice di iscrizioni."
+    },
+    {
+      "id": "quinto",
+      "nome": "Quinto",
+      "genere": "M",
+      "eta": "giovane",
+      "glb": "quinto_v2.glb",
+      "terme": "quinto_terme.glb",
+      "presentazione": "Inviato di Plinio il Vecchio per scoprire le cause delle scosse."
+    },
+    {
+      "id": "anziano",
+      "nome": "Tiberio",
+      "genere": "M",
+      "eta": "anziano",
+      "glb": "anziano.glb",
+      "terme": null,
+      "presentazione": "Vecchio magistrato di Pompei, ricorda bene il terremoto del 62."
+    }
   ],
   "npc": [
-    {"id": "aurelia_npc", "glb": "aurelia_v2.glb", "genere": "F", "eta": "giovane", "somiglia": "aurelia"},
-    {"id": "quinto_npc", "glb": "quinto_gioco.glb", "genere": "M", "eta": "giovane", "somiglia": "quinto"}
+    {
+      "id": "aurelia_npc",
+      "glb": "aurelia_v2.glb",
+      "genere": "F",
+      "eta": "giovane",
+      "somiglia": "aurelia"
+    },
+    {
+      "id": "quinto_npc",
+      "glb": "quinto_gioco.glb",
+      "genere": "M",
+      "eta": "giovane",
+      "somiglia": "quinto"
+    },
+    {
+      "id": "livia_npc",
+      "glb": "bionda.glb",
+      "genere": "F",
+      "eta": "giovane",
+      "somiglia": "livia",
+      "solo_lupanare": true
+    }
   ],
-  "note": "Per aggiungere un personaggio: carica il .glb (scheletro Mixamo) e aggiungi una riga qui. Un modello che non si carica viene ignorato."
+  "note": "Per aggiungere un personaggio: carica il .glb (scheletro Mixamo) e aggiungi una riga qui. Un modello che non si carica viene ignorato.",
+  "lupanare_principale": {
+    "id": "livia",
+    "nome": "Livia",
+    "genere": "F",
+    "eta": "giovane",
+    "glb": "bionda.glb",
+    "nota": "Sempre al Lupanare: è la ragazza centrale, prende il posto di Fortunata (dialoghi e indizio dei graffiti)."
+  }
 }
