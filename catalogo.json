@@ -23,6 +23,26 @@
       "nome": "Domus dell'Astronomo",
       "glb": "domus_astronomo.glb",
       "json": "domus_astronomo.json"
+    },
+    {
+      "id": "pigmalione",
+      "nome": "Pigmalione e Galatea",
+      "glb": "pigmalione.glb"
+    },
+    {
+      "id": "fontana_abbondanza",
+      "nome": "Fontana dell'Abbondanza",
+      "glb": "fontana_abbondanza.glb"
+    },
+    {
+      "id": "apollo_bronzo",
+      "nome": "Apollo di bronzo (con piedistallo)",
+      "glb": "apollo.glb"
+    },
+    {
+      "id": "diana_bronzo",
+      "nome": "Diana di bronzo (con piedistallo)",
+      "glb": "diana.glb"
     }
   ],
   "note": "Per aggiungere un oggetto all'editor: carica il .glb su GitHub e aggiungi una riga qui."
