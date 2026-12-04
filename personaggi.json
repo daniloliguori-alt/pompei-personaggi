@@ -55,18 +55,34 @@
       "somiglia": "quinto"
     },
     {
-      "id": "livia_npc",
+      "id": "valeria_npc",
       "glb": "bionda.glb",
       "genere": "F",
       "eta": "giovane",
-      "somiglia": "livia",
+      "somiglia": "valeria",
+      "solo_lupanare": true
+    },
+    {
+      "id": "valeria_ramata",
+      "glb": "valeria_ramata.glb",
+      "genere": "F",
+      "eta": "giovane",
+      "note": "variante di colore: capelli ramati, veste azzurra",
+      "solo_lupanare": true
+    },
+    {
+      "id": "valeria_castana",
+      "glb": "valeria_castana.glb",
+      "genere": "F",
+      "eta": "giovane",
+      "note": "variante di colore: capelli castani, veste verde",
       "solo_lupanare": true
     }
   ],
   "note": "Per aggiungere un personaggio: carica il .glb (scheletro Mixamo) e aggiungi una riga qui. Un modello che non si carica viene ignorato.",
   "lupanare_principale": {
-    "id": "livia",
-    "nome": "Livia",
+    "id": "valeria",
+    "nome": "Valeria",
     "genere": "F",
     "eta": "giovane",
     "glb": "bionda.glb",
